@@ -16,8 +16,6 @@ My expertise includes:
 
 ● 🖥️ C++ and C# for software development
 
-● 🎯 Dart for cross-platform app development
-
 ● 🌐 HTML for web basics
 
 Currently, I’m exploring 🤖 Machine Learning 
