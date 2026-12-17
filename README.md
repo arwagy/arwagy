@@ -1,5 +1,5 @@
 Hi there! 
-I’m a Data Scientist and Data Analyst 
+I’m a Data Scientist and AI 
 passionate about turning data into actionable insights. 
 With a strong foundation in Data Structures and Algorithms,
 I’ve honed my problem-solving skills through competitions
